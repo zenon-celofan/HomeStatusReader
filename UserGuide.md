@@ -2,7 +2,7 @@
 
 ## What Is It?
 
-A compact ESP8266-based status display that shows a 4-character alphanumeric value fetched from a web API endpoint on a 4-digit LED matrix display. It periodically polls the configured endpoint and displays the normalized value (e.g. `HOME`, `AWAY`, `1234`). Firmware version: `0.1.1`.
+A compact ESP8266-based status display that shows a 4-character alphanumeric value fetched from a web API endpoint on a 4-digit LED matrix display. It periodically polls the configured endpoint and displays the normalized value (e.g. `HOME`, `AWAY`, `1234`). Firmware version: `0.1.2`.
 
 ---
 

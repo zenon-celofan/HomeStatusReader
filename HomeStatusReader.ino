@@ -26,7 +26,7 @@
 #include "wifi_utils.h"
 
 // Firmware version (must match the GitHub release tag)
-#define FIRMWARE_VERSION "0.1.1"
+#define FIRMWARE_VERSION "0.1.2"
 #define MAX_UPDATE_ATTEMPTS 2
 
 #define GITHUB_REPO_URL "https://github.com/zenon-celofan/HomeStatusReader"
@@ -528,7 +528,11 @@ void setup() {
   matrixDisplay.setIntensity(brightness); // Set initial brightness level
 
   String storedPassword;
-  if (loadWiFiCredentials(ssid, storedPassword) && connectToWiFi(ssid, storedPassword)) {
+  bool hasCredentials = loadWiFiCredentials(ssid, storedPassword);
+  if (hasCredentials) {
+    password = storedPassword; // Keep global credentials for runtime reconnects
+  }
+  if (hasCredentials && connectToWiFi(ssid, storedPassword)) {
     Serial.println("WiFi connected using stored credentials.");
     displayIPAddress(); // Display IP address in parts
 
