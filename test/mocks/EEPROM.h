@@ -3,7 +3,7 @@
 #include <cstdint>
 #include <cstring>
 
-#define TEST_EEPROM_SIZE 128
+#define TEST_EEPROM_SIZE 512
 
 extern uint8_t test_eeprom_mem[TEST_EEPROM_SIZE];
 
