@@ -26,7 +26,7 @@
 #include "wifi_utils.h"
 
 // Firmware version (must match the GitHub release tag)
-#define FIRMWARE_VERSION "0.1.0"
+#define FIRMWARE_VERSION "0.1.1"
 #define MAX_UPDATE_ATTEMPTS 2
 
 #define GITHUB_REPO_URL "https://github.com/zenon-celofan/HomeStatusReader"
