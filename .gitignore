@@ -1,0 +1,4 @@
+ignored/
+build/
+test/test_*
+!test/test_*.cpp
